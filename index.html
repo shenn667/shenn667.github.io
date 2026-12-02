@@ -21,16 +21,16 @@ ul.cards li { border: 1px solid #ccc; border-radius: 8px; padding: .9rem 1rem; }
 <ul class="cards">
 <li><strong><a href="eval/">cited-rag — Evaluation</a></strong> (Software Quality Engineering)<br>
 <span class="meta">Reproducible benchmark (measured on v0.1.0, identical on v0.1.1): Recall@5 = 1.00, MRR = 0.93, correct-refusal = 1.00 (12/12), n = 52. Protocol, gates C1–C6, honest limitations.</span></li>
-<li><strong><a href="https://github.com/shenn667/cited-rag">cited-rag on GitHub</a></strong><br>
-<span class="meta">Offline hybrid RAG (BM25 + TF-IDF + RRF) with citations. Stdlib-only.</span></li>
-<li><strong><a href="https://pypi.org/project/cited-rag/">cited-rag on PyPI</a></strong><br>
-<span class="meta">v0.1.1 (70 tests) — <code>pip install cited-rag</code>.</span></li>
 <li><strong><a href="https://github.com/shenn667/agent-context-bridge">agent-context-bridge</a></strong> (MCP Server)<br>
-<span class="meta">v0.3.2 (92 tests, -98.7% tokens). GitHub/PyPI/MCP Registry/Glama. Context persistence for AI agents.</span></li>
+<span class="meta">v0.4.0 — Inter-agent memory and context bridge (atomic 0600 persistence, XDG state, rejected_patches, MCP readonly). <a href="https://pypi.org/project/agent-context-bridge/">PyPI</a> — <code>pip install agent-context-bridge</code>. Listed on MCP Registry and Glama.</span></li>
+<li><strong><a href="https://github.com/shenn667/cited-rag">cited-rag</a></strong> (Cited RAG)<br>
+<span class="meta">v0.2.0 — Local cited RAG, zero hallucination by design (continuous progress score, rejection memory, SHA-256 circuit-breaker, index best-snapshot restore). <a href="https://pypi.org/project/cited-rag/">PyPI</a> — <code>pip install cited-rag</code>. Offline, stdlib-only.</span></li>
 <li><strong><a href="https://github.com/shenn667/llm-eval-ci">llm-eval-ci</a></strong> (CI Gate)<br>
-<span class="meta">v0.1.2 (159 tests, 100% check coverage + check-text CLI). Deterministic evals that fail builds on regressions.</span></li>
-<li><strong><a href="https://github.com/shenn667/claude-verified-agent">claude-verified-agent</a></strong> (Verified Agent Demo)<br>
-<span class="meta">48 tests, 4 CI gates + Banking/SecOps vertical. End-to-end: context → cited answer → PII/injection gate.</span></li>
+<span class="meta">v0.2.0 — Deterministic offline CI gates for LLMs (atomic append-only audit, secret redaction, fail-open OTLP). <a href="https://pypi.org/project/llm-eval-ci/">PyPI</a> — <code>pip install llm-eval-ci</code>.</span></li>
+<li><strong><a href="https://github.com/shenn667/claude-verified-agent">claude-verified-agent</a></strong> (Verified Agent)<br>
+<span class="meta">v0.2.0 — End-to-end verified agent combining all 3 pillars (watchdog wrapper, 3-trial verifier, action_gate exit codes). <a href="https://pypi.org/project/claude-verified-agent/">PyPI</a> — <code>pip install claude-verified-agent</code>.</span></li>
+<li><strong><a href="https://github.com/shenn667/secops-brain-rag">secops-brain-rag</a></strong> (SecOps RAG)<br>
+<span class="meta">v0.1.0 — RBAC-filtered SecOps RAG with secret redaction, fail-closed timeout, and OTLP telemetry. <a href="https://pypi.org/project/secops-brain-rag/">PyPI</a> — <code>pip install secops-brain-rag</code>.</span></li>
 </ul>
 <p class="meta">Static site for <code>shenn667.github.io</code>. See <a href="eval/">/eval/</a> for the full SQE report.</p>
 </body>
